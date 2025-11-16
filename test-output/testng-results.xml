@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-16T15:26:21 IST" name="Suite" finished-at="2025-11-16T15:26:35 IST" duration-ms="13944">
+    <groups>
+    </groups>
+    <test started-at="2025-11-16T15:26:21 IST" name="Test" finished-at="2025-11-16T15:26:35 IST" duration-ms="13944">
+      <class name="com.qa.leaftaps.tests.LoginTest">
+        <test-method signature="loginTest()[pri:0, instance:com.qa.leaftaps.tests.LoginTest@73a1e9a9]" started-at="2025-11-16T15:26:21 IST" name="loginTest" finished-at="2025-11-16T15:26:35 IST" duration-ms="13850" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+      </class> <!-- com.qa.leaftaps.tests.LoginTest -->
+      <class name="com.qa.leaftaps.tests.CreateLeadTest">
+        <test-method signature="runCreateLead()[pri:0, instance:com.qa.leaftaps.tests.CreateLeadTest@33d512c1]" started-at="2025-11-16T15:26:21 IST" name="runCreateLead" finished-at="2025-11-16T15:26:35 IST" duration-ms="13869" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runCreateLead -->
+      </class> <!-- com.qa.leaftaps.tests.CreateLeadTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
